@@ -1,4 +1,4 @@
-# dfir_signum
+# AI-powered live Linux forensic triage tool
 
 > **SIGNUM — AI-powered signal detection in live Linux artifacts**
 
