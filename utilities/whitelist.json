@@ -1,0 +1,25 @@
+{
+    "_comment": "SIGNUM Analyst Whitelist — add known-good items here to suppress false positives.",
+    "_comment2": "The analyzer injects this list into the LLM prompt so the AI will not flag whitelisted items.",
+    "processes": [
+        {
+            "name": "signum_collector.py",
+            "reason": "SIGNUM forensic collector — the tool that generated these artifacts"
+        },
+        {
+            "name": "signum_AI_analyzer.py",
+            "reason": "SIGNUM AI analyzer — authorized forensic analysis tool"
+        }
+    ],
+    "paths": [
+        {
+            "path": "/tmp/test_case",
+            "reason": "SIGNUM artifact staging directory used during authorized testing"
+        }
+    ],
+    "users": [],
+    "packages": [],
+    "notes": [
+        "This are related to the SIGNUM Collector Tools."
+    ]
+}
